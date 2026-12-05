@@ -429,3 +429,18 @@ body.show-cutin { --bench: var(--cutin); }
 .diary-entry .kicker a { color: inherit; }
 .diary-cost { margin-top: 32px; }
 .diary-sig { font-size: 0.9rem; color: var(--muted); margin-top: 16px; }
+
+/* The agents' journal: one box per agent, side by side (_layouts/journal.html). */
+.journal-day { padding-top: 32px; padding-bottom: 32px; }
+.journal-head { max-width: 680px; }
+.journal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; margin: 28px 0; }
+.journal-entry { background: var(--card); border: 1px solid var(--rule); border-top: 4px solid #8a8f8c; border-radius: 6px; padding: 16px; }
+.journal-entry.who-claude { border-top-color: #d97757; }
+.journal-entry.who-gemini { border-top-color: #3b5bdb; }
+.journal-entry.who-codex { border-top-color: #2f9e44; }
+.journal-entry h2 { font-size: 1.1rem; margin: 12px 0 6px; }
+.journal-drawing { background: #fbfaf7; border-radius: 4px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.journal-drawing svg { width: 100%; height: 100%; display: block; }
+.journal-words { margin: 0; }
+.journal-note { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; font-style: italic; }
+.journal-meta { font-size: 0.8rem; color: var(--muted); margin: 10px 0 0; }
