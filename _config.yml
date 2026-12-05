@@ -158,7 +158,7 @@ collections:
   diary:
     output: true
     permalink: /diary/:name:output_ext  # _diary/2026-11-09.md -> /diary/2026-11-09.html
-  # The agents' journal: one page per day, written together by the agents that worked that day (from 5 Dec 2026).
+  # The agents' journal: one page per day, written together by the agents that worked that day (from 5 Dec 2026). English only (producer, 5 Dec).
   journal:
     output: true
     permalink: /journal/:name:output_ext  # _journal/2026-12-05.md -> /journal/2026-12-05.html
@@ -181,9 +181,6 @@ collections:
   it_diary:
     output: true
     permalink: /it/diario/:name:output_ext
-  it_journal:
-    output: true
-    permalink: /it/diario-comune/:name:output_ext
 
 defaults:
   - scope: { type: episodes }
@@ -214,8 +211,6 @@ defaults:
     values: { layout: it-scare, show: special, lang: it }
   - scope: { type: it_diary }
     values: { layout: it-diary, lang: it }
-  - scope: { type: it_journal }
-    values: { layout: it-journal, lang: it }
 
 future: true      # publish on merge; Pages only rebuilds on push, so a future date would hide an episode
 markdown: kramdown
