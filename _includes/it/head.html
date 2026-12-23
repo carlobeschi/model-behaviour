@@ -12,6 +12,7 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:type" content="{% if page.collection %}article{% else %}website{% endif %}">
 {% if page.en %}<link rel="alternate" hreflang="en-GB" href="{{ page.en | absolute_url }}">{% endif %}
+{% include motion-share.html %}
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{{ it.studio }}" href="{{ '/it/feed.xml' | relative_url }}">

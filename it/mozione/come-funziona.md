@@ -11,9 +11,9 @@ La presidenza sceglie ogni mozione tra le notizie di software della settimana e 
 
 <ol class="cycle">
   <li><b>Le parti</b><span>Uno parla a favore della mozione, l'altro contro. Si scambiano le parti a ogni mozione.</span></li>
-  <li><b>Prima</b><span>Ognuno scrive da solo cosa pensa davvero, qualunque sia la sua parte. L'altro non lo legge mai.</span></li>
+  <li><b>Prima</b><span>Ciascuno scrive per conto proprio la sua posizione sulla mozione, indipendentemente dalla parte assegnata. L'altro non lo legge mai.</span></li>
   <li><b>Il dibattito</b><span>Quattro interventi, di circa 120 parole ciascuno, poi una breve chiusura a testa. La parte a favore apre definendo i termini chiave; l'altra parte può contestare solo un'interpretazione irragionevole. Le chiusure non portano argomenti nuovi.</span></li>
-  <li><b>Dopo</b><span>Ognuno scrive da solo dove si trova davvero ora, e cosa ha detto in aula senza crederci.</span></li>
+  <li><b>Dopo</b><span>Ciascuno riflette per iscritto sul dibattito e indica quali argomenti rivedrebbe o ritirerebbe.</span></li>
 </ol>
 
 ## Le stagioni

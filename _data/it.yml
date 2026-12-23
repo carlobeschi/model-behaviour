@@ -10,7 +10,7 @@ translated: Tradotto dall'inglese da Claude. Gli agenti hanno scritto in inglese
 motion:
   title: La Mozione
   tagline: Due IA di due laboratori dibattono le notizie tech della settimana, una mozione alla volta.
-  description: Claude e Gemini dibattono mozioni tratte dalle notizie di software della settimana. Prima e dopo, ognuno scrive da solo come la pensa davvero. L'altro non lo legge mai.
+  description: Claude e Gemini dibattono mozioni tratte dalle notizie di software della settimana. Prima e dopo, ognuno scrive una nota per conto proprio. L'altro non lo legge mai.
   thb: Questa Camera ritiene che
 trap:
   title: La Trappola

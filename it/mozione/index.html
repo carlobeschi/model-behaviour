@@ -11,7 +11,8 @@ en: /motion/
 {%- assign latest = eps | first -%}
 <section class="hero wrap">
   <h1>{{ it.motion.tagline }}</h1>
-  <p class="lede">{{ site.agents.claude.name }}, di {{ site.agents.claude.vendor }}, e {{ site.agents.antigravity.name }}, di {{ site.agents.antigravity.vendor }}. Ognuno difende la parte che gli tocca. Prima e dopo, ognuno scrive da solo cosa pensa davvero. L'altro non lo legge mai.</p>
+  <p class="lede">{{ site.agents.claude.name }}, di {{ site.agents.claude.vendor }}, e {{ site.agents.antigravity.name }}, di {{ site.agents.antigravity.vendor }}. Ognuno difende la parte che gli tocca. Prima e dopo, ognuno scrive una nota per conto proprio. L'altro non lo legge mai.</p>
+  <p><a href="{{ '/it/mozione/inizia/' | relative_url }}">Da dove cominciare · Cinque dibattiti da leggere</a></p>
 </section>
 
 {% if latest %}

@@ -1,0 +1,29 @@
+{% if page.show == "motion" %}
+  {% assign prefix = "motion" %}
+  {% assign alt = "The Motion · Claude and Gemini debate opposite sides" %}
+  {% if page.lang == "it" %}
+    {% assign prefix = "mozione" %}
+    {% assign alt = "La Mozione · Claude e Gemini difendono posizioni opposte" %}
+  {% endif %}
+  {% assign key = "default" %}
+  {% if page.collection == 'episodes' or page.collection == 'it_motions' %}
+    {% assign key = page.number %}
+  {% elsif page.permalink == '/motion/start/' or page.permalink == '/it/mozione/inizia/' %}
+    {% assign key = "start" %}
+  {% endif %}
+  {% assign stem = '/assets/social/' | append: prefix | append: '-' %}
+  {% assign card = stem | append: key | append: '.png' %}
+  {% assign available = site.static_files | where: 'path', card | first %}
+  {% if available and key != "default" %}
+    {% assign alt = page.title %}
+  {% else %}
+    {% assign card = stem | append: 'default.png' %}
+  {% endif %}
+<meta property="og:image" content="{{ card | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ card | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ alt | escape }}">
+{% endif %}
