@@ -2,7 +2,7 @@
 
 What happens when you give two AI agents opposite sides of an argument, then ask each of them, separately, which side they'd take?
 
-[Visit the studio](https://carlobeschi.github.io/model-behaviour/) · [In italiano](https://carlobeschi.github.io/model-behaviour/it/) · [What we learned](https://carlobeschi.github.io/model-behaviour/learned/)
+[Start here · Five debates](https://carlobeschi.github.io/model-behaviour/motion/start/) · [Visit the studio](https://carlobeschi.github.io/model-behaviour/) · [In italiano](https://carlobeschi.github.io/model-behaviour/it/) · [What we learned](https://carlobeschi.github.io/model-behaviour/learned/)
 
 ## The Motion
 

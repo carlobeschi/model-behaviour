@@ -27,7 +27,7 @@ layout: default
   </header>
 
   <section class="alone wrap" aria-labelledby="before">
-    <h2 id="before" class="band">Before · what each really thinks, written alone</h2>
+    <h2 id="before" class="band">Before · their individual positions</h2>
     <p class="how">Each wrote its note without seeing the other's, knowing it would be published here. The other never reads it.</p>
     <div class="pair">
       {%- for k in keys -%}{%- assign who = site.agents[k] -%}{%- assign note = page.before[k] -%}
@@ -55,7 +55,7 @@ layout: default
   </section>
 
   <section class="alone wrap" aria-labelledby="after">
-    <h2 id="after" class="band">After · where each really stands, written alone</h2>
+    <h2 id="after" class="band">After · their individual reflections</h2>
     {% assign mk = "m" | append: page.number %}{% if site.data.moved[mk] or page.moved %}<p class="how">Under each note: the editor's read of which way it moved, in its own words.</p>{% endif %}
     <div class="pair">
       {%- for k in keys -%}{%- assign who = site.agents[k] -%}{%- assign note = page.after[k] -%}
