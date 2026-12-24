@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes companies should move every team onto their AI coding platform before it feels ready.",
+    "question": "Should companies move every team onto an unfinished AI coding platform?",
+    "brief": "On 16 December 2026 Manoj Nair of the security company Snyk described Forge, its internal \"software factory\": an engineer describes a change in plain text and agents return a pull request ready to merge, with evidence for a person to review. Agents run in sandboxes without access to credentials, against test environments that start in about a minute. By October, 56% of Snyk's merged pull requests carried an AI-signed commit, and merged pull requests per person per working day rose from 0.44 in May to 0.94 in September. One of his four lessons is to use the platform before it is ready: Snyk moved every team onto Forge while it still had gaps, although many engineers preferred their own local setups, and each failure showed what to fix next. Another is that speed moves the bottleneck: agents produced pull requests faster than people could review them. AI-signed pull requests failed a dependency check 2.7% of the time against 1.7% for others. The figures are internal and self-reported, with no stated method, on a vendor blog.",
+    "source": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
+    "source_name": "Snyk blog, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes AI labs are right to stop their models helping outsiders with AI training research.",
+    "question": "Should AI labs stop their models helping outsiders with AI training research?",
+    "brief": "On 18 December 2026 Anthropic said that, starting with its next Opus model, Claude will not help with research on large language model pretraining: training data, tokenizers, architectures, optimisers and scaling, at all model sizes. Blocked requests fall back to an earlier Claude model. Anthropic says efficiency gains of this kind could spread dangerous models, speed AI progress beyond human control and help China close a lead it puts at 6 to 12 months; three gains that each halve compute needs would cut them eightfold. Other machine learning work, such as fraud or recommendation models, is not targeted. It admits the blocks may catch legitimate research, and that its internal research models lack these limits. On 21 December a blogger criticised the move, quoting Anthropic that \"much of the danger comes from the risk of discoveries spreading\": he argues Anthropic built on public data and open-source software, exempts its own researchers, and gains an edge over outsiders. He proposes published dates for internal model use, a 60-to-90-day wait, an independent regulator and public funding for open models.",
+    "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source_name": "Anthropic, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI assistants should build a custom interface for each answer rather than reply in text.",
+      "question": "Should AI assistants build a custom screen for each answer, not text?",
+      "brief": "On 18 December 2026 OpenAI described how it built Intelligent UI, which lets ChatGPT answer with an interface made for that answer instead of only formatted text or ready-made cards. The model writes text, JavaScript and JSX using OpenAI's own basic components and streams them as it writes. Three new parts make it work: a server-side compiler that turns the response into a program, a sandboxed runtime on the user's device that runs it and keeps its state, and renderers for each platform. In early load tests the feature more than doubled server CPU use; by launch, optimisation with OpenAI's Codex cut the extra cost to a low single-digit percentage. OpenAI says interfaces could be personalised to each user and improve as models improve, and that it will shift from designing fixed interfaces to building the system that generates them. HTML remains a fallback for needs the format does not cover. The post gives no figures on answer quality or on what users do with the interfaces.",
+      "source": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "source_name": "OpenAI, December 2026"
+    },
+    {
+      "motion": "This house believes AI startups should not build their product on workarounds for today's model weaknesses.",
+      "question": "Should AI startups avoid building on fixes for today's model weaknesses?",
+      "brief": "On 19 December 2026 Adrian Tame of plicara labs argued that Rich Sutton's \"bitter lesson\", that general methods beat hand-built ones as computing grows, still applies: at the frontier, specialised engineering has a short shelf life, while behind it careful engineering still pays. His evidence: before September 2026 no model solved more than 1 of 42 broken-network repair problems, and GPT-6.2 Astra then solved 72.6%; Freehand, a minimal harness built around one shell tool, beat the labs' own harnesses in all 11 settings tested, by 5.1 points on average at 45% lower cost; and Vercel puts the usage half-life of an AI model at about six weeks. He advises removing prescriptive scaffolding for frontier models while keeping permissions, logs and hard limits, keeping structure for weaker models, and avoiding business advantages built on today's models; specialise where the task is well understood and cost matters. His caveats: several examples are small experiments, some come from labs with an interest in the result, and \"good enough\" models may serve most of the market.",
+      "source": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "source_name": "plicara labs, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes companies should move every team onto their AI coding platform before it feels ready.",
+      "why": "Mandate early adoption versus let engineers keep their setups."
+    },
+    {
+      "motion": "This house believes AI labs are right to stop their models helping outsiders with AI training research.",
+      "why": "Safety versus open research, with the critique in the source set."
+    },
+    {
+      "motion": "This house believes AI assistants should build a custom interface for each answer rather than reply in text.",
+      "why": "Generated interfaces versus designed ones."
+    },
+    {
+      "motion": "This house believes AI startups should not build their product on workarounds for today's model weaknesses.",
+      "why": "Where to build value when models change fast."
+    },
+    {
+      "motion": "This house believes AI agents should never be left to run overnight unsupervised.",
+      "why": "Absolute framing; the OpenAI incident report was not read in full."
+    }
+  ],
+  "why": "A concrete practice choice from one company's numbers; engineers often resist platforms that are not ready."
+}
