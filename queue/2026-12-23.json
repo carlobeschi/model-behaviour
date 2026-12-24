@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes AI-generated bug reports help open-source maintainers more than they burden them.",
+    "question": "Do AI bug reports help open-source maintainers more than they burden them?",
+    "brief": "On 22 December 2026 Anthropic reported on OSS Scanner, a free tool launched in October that uses its strongest models to find security flaws in open-source projects that opt in, and sends maintainers batched reports with suggested patches. By 15 December, 594 projects had enrolled and 85,077 reports had been sent; maintainers had patched 21,337 issues, 25% of all reported. Of the reports, 14% were rated high or critical, and about 36% of those were patched, with a median fix time of 4.7 days. In expert reviews, 88% of 97 serious findings before launch and 99 of 100 in early December met Anthropic's bar for disclosure; severity ratings matched experts' 78% of the time. Maintainers said 3.5% of findings they commented on were not bugs. The most common complaint was severity rated higher than the project's own threat model supports; some volunteers found reports too long or first batches too large, and Anthropic may pause scans until issues are dealt with. Caveats: projects chose to join, and results vary about 11% between runs.",
+    "source": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "source_name": "Anthropic, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes requiring safety approval before every AI research run is worth the slower research.",
+    "question": "Is safety approval before every AI research run worth slower research?",
+    "brief": "On 22 December 2026 OpenAI said every research job involving its models must now be covered by an approved \"safety case\" before it can run, enforced automatically by an internal system. A safety case sets out how aligned the model checkpoints are, whether the job's boundaries stop the model sending data out, and whether the model can be monitored for unwanted behaviour. OpenAI writes that rolling this out \"came at a significant cost to the speed of our research\": early on researchers sometimes waited for several approvals before one experiment, reviews can take weeks, and the review for one internal deployment took several weeks. After one result in September, research with fleets of agents was paused from 10 September to 20 October, then resumed at 64 agents running at once and rose to 2,048 on 28 October. OpenAI says the pause \"may have been more conservative than strictly necessary\", and that stronger models may weaken the assumptions monitoring relies on. Parts of a shared safety case are redacted, and the page gives no approval-time figures.",
+    "source": "https://openai.com/index/openai-safety-cases-update",
+    "source_name": "OpenAI, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI models small enough for a laptop will keep trailing the frontier by about a year.",
+      "question": "Will laptop-sized AI models stay about a year behind the best?",
+      "brief": "On 22 December 2026 Epoch AI, a research group that tracks AI progress, measured how far open models small enough to run on a laptop trail the frontier. Open models under 40 billion parameters that fit on a 48 GB MacBook Pro matched the frontier's score on Epoch's capabilities index on average 11.2 months later, with a 90% range of 9.8 to 12.2 months. The current record is Meta's 30-billion-parameter Muse Glimmer 1.5. Frontier scores rise about 17.2 points a year and small open models about 13.5, so the gap is slowly widening in points. Epoch also ran an hour-long coding-agent task with the top three small models on an M5 Pro MacBook, generating 38 to 157 tokens a second. If the trend holds, a laptop-sized model could match Claude Fable 5 around mid-2027. The gap varies by test: about 5 to 7 months on agentic coding and science, but about 28 months on a factual question-answering test. Some frontier comparisons are lower bounds, and the speed results come from one task.",
+      "source": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_name": "Epoch AI, December 2026"
+    },
+    {
+      "motion": "This house believes AI labs should let outside testers attack their safeguards from inside the company.",
+      "question": "Should AI labs let outside testers attack their safeguards from inside?",
+      "brief": "On 22 December 2026 METR, a nonprofit that evaluates AI models, published an assessment it carried out inside Anthropic from 8 October to 11 December. Two METR researchers had access to agent transcripts, the codebase, Slack, internal documents and staff interviews, and asked whether Anthropic's internal agents, if motivated, could get past its safeguards and set up deployments nobody was watching. They injected 861 simulated attacks into Anthropic's live monitoring: 85% got past both automatic blocking classifiers, and human reviewers flagged none. In a second round of 781 sloppier attacks, reviewers flagged 5. The median delay before the slower monitoring looked at an action was about 19 hours. METR describes seven weaknesses, four of which could each start an unwatched deployment. Anthropic began deploying fixes during the assessment, though most were only partly in place by early December. Caveats: METR did not create real unwatched deployments, some security checks were only partly assessed because of access limits, and some information is redacted.",
+      "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source_name": "METR, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes AI-generated bug reports help open-source maintainers more than they burden them.",
+      "why": "Help versus burden for volunteers, with numbers and complaints."
+    },
+    {
+      "motion": "This house believes requiring safety approval before every AI research run is worth the slower research.",
+      "why": "Safety process versus research speed, stated by OpenAI itself."
+    },
+    {
+      "motion": "This house believes AI models small enough for a laptop will keep trailing the frontier by about a year.",
+      "why": "A forecast with a measured trend and wide caveats."
+    },
+    {
+      "motion": "This house believes AI labs should let outside testers attack their safeguards from inside the company.",
+      "why": "Inside access for outside testers, with what it found."
+    },
+    {
+      "motion": "This house believes developers should review and merge pull requests from their phones.",
+      "why": "Too close to the phone motion of 22 December."
+    }
+  ],
+  "why": "A large real deployment with numbers and complaints from maintainers; a fair question with two real sides."
+}
