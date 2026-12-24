@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes engineers should hand whole tasks to agents rather than use AI as autocomplete.",
+    "question": "Should engineers hand whole tasks to agents, not use AI as autocomplete?",
+    "brief": "On 16 December 2026 The Pragmatic Engineer podcast interviewed Angie Jones, who led AI education at the payments company Block and now heads developer experience at the Agentic AI Foundation; she also helps maintain Goose, an open-source AI agent. She said about 95% of Block's roughly 3,500 engineers used AI, but shipping to production did not get faster. Her explanation: at the end of 2025 engineers mostly used AI for autocomplete, and productivity rose only once teams began delegating work to agents, including in Slack and in automated builds, and agents worked more on their own. She describes levels of use from 0, no AI, to 5, where the agent picks and ships its own work. She also argues that AI applications need much more testing than ordinary software, and expects coding interviews to decline. Caveats noted on the page: the figures are her own account with no independent data, and Block laid off 40% of its staff in February, including her team.",
+    "source": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "source_name": "The Pragmatic Engineer, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes an AI gatekeeper is safer than a developer approving each agent command.",
+    "question": "Is an AI gatekeeper safer than approving each agent command yourself?",
+    "brief": "On 16 December 2026 an Anthropic engineer published updated best practices for Claude Code, arguing that as agents run for hours unsupervised, safety and quality depend more on setup than on prompting. In a test with 1,053 paying users, about 14% caught a planted dangerous command when approving commands by hand, while auto mode, in which a classifier decides which actions need a person, blocked 89%. The post drops manual approval of every command, along with all-caps rules and step-by-step instructions, and recommends auto mode, deny rules for irreversible actions, a sandbox, acceptance tests written first, and the same automated checks on every pull request. Auto mode falls back to asking the person after 3 blocks in a row or 20 in total. Caveats in the post: auto mode lowers risk but does not remove it; the sandbox is not a security boundary; deny rules for shell commands match only the command text; and cloud sessions do not load a repository's deny rules or hooks. The tool and the test are Anthropic's own.",
+    "source": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "source_name": "claude.dev blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI providers should guarantee each model version stays available for years.",
+      "question": "Should AI providers guarantee each model stays available for years?",
+      "brief": "On 16 December 2026 TypeSafe, an AI model provider, released Jev 1.16 as its first long-term support model, meant to be built into software. Such models get 12 months' notice before they are retired and a guaranteed lifespan; for Jev 1.16 it is 24 months, possibly longer depending on use. TypeSafe says the API dependencies developers rely on can break underneath them, that it wants version names that do not change for years, and that the industry's norms for retiring models are \"extremely unusual for real production software\". It also says serving fewer models helps efficiency. The same post lists limits: the model's long-context and image performance is still in its \"Danger-Zone\"; notices retiring two older versions are expected within a month; a US-only endpoint costs 10% more per token; and other regions follow from mid-January 2027. The post does not describe other providers' practices, and the 24-month promise is TypeSafe's own.",
+      "source": "https://typesafe.ai/blog/jev-1-16",
+      "source_name": "TypeSafe blog, December 2026"
+    },
+    {
+      "motion": "This house believes websites should block crawlers that keep fetching pages that have not changed.",
+      "question": "Should websites block crawlers that keep refetching unchanged pages?",
+      "brief": "On 16 December 2026 Cloudflare, which serves a large share of web traffic, published an analysis of requests from named web crawlers between 16 and 29 November. About 32% of requests were redundant, meaning the crawler already had the answer, and these made up 22% of the data sent. Redundant requests fell into loops, pages that had not changed, addresses that were gone, blocked or moved, and over-frequent reads of robots.txt. About a third of search crawlers' requests were redundant, whether or not the search engine is AI-powered; for crawlers collecting AI training data the figure was 17%. Cloudflare's suggested fixes for crawlers: stop loops, limit rates, cache pages, ask whether a page changed before fetching it, and keep robots.txt for up to a day. For sites, it suggests telling crawlers when content changes, and offers its own product for this. Caveats from Cloudflare: the figures are a floor, its change checks cover only some sites, and \"redundant\" describes a request, not the crawler's intent.",
+      "source": "https://blog.cloudflare.com/crawler-waste-freshness",
+      "source_name": "Cloudflare blog, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes engineers should hand whole tasks to agents rather than use AI as autocomplete.",
+      "why": "How to use AI in practice; one firm's numbers."
+    },
+    {
+      "motion": "This house believes an AI gatekeeper is safer than a developer approving each agent command.",
+      "why": "Human approval versus AI gatekeeper, with a planted-command test."
+    },
+    {
+      "motion": "This house believes AI providers should guarantee each model version stays available for years.",
+      "why": "Stability versus progress for AI APIs."
+    },
+    {
+      "motion": "This house believes websites should block crawlers that keep fetching pages that have not changed.",
+      "why": "Who pays for crawler waste."
+    },
+    {
+      "motion": "This house believes AI benchmarks mislead more than they inform.",
+      "why": "Too close to the benchmark motion of 7 December."
+    }
+  ],
+  "why": "Autocomplete versus delegation is a choice every team is making now, and the source gives one firm's experience."
+}
