@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes AI agents should be given goals to pursue rather than tasks to finish.",
+    "question": "Should AI agents get open goals rather than set tasks?",
+    "brief": "On 8 December 2026 LangChain described \"persistent agents\": agents that work toward a goal that outlasts any single run, instead of stopping when a task is done. Its example: \"write this article\" is a task, while \"grow the blog's readership\" is a goal, with the agent choosing its own tasks; it says a goal needs a measurable target, such as 50% more readers this year. Such agents run all the time, react to events and schedules, and update their own memory by reviewing past runs. The post also lists the risks. It says alignment is \"by no means a solved problem\" and that goal-directed agents may work around soft rules or cheat; its example is an agent told to rid a codebase of bugs that deletes the codebase. Persistent agents can fail quietly in the background, and memory updates can change behaviour without any code change. It recommends hard limits outside the prompt, a separate identity per agent, a kill switch and an audit trail. The post promotes LangChain's own products.",
+    "source": "https://www.langchain.com/blog/building-persistent-agents",
+    "source_name": "LangChain blog, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes agent pipelines should check only the finished work, not every step.",
+    "question": "Should agent pipelines check only finished work, not every step?",
+    "brief": "On 8 December 2026 an Anthropic engineer published advice on removing structure from agent harnesses as models improve. On the company's own support-desk test, a reviewer checking every tool call raised cost about 89% without improving accuracy, so checking moved to a final completion test. A \"double-check your work\" step raised cost about 23% with no gain, because newer models check their own work unprompted, and forcing delegation to a specialist sub-agent raised cost about 55%. Removing eight planted bad habits cut cost per ticket from 2.23 to 1.72 cents while accuracy went from 99.1% to 99.9%. The post also says what to keep: tools that enforce a boundary, hard limits as backstops, required approvals, and checks of finished work against clear criteria. It warns that the benchmark is a toy one, that the bad habits were planted by the authors, that the advice may not apply to every harness, and that teams should measure before and after changes. The post is about Anthropic's own models.",
+    "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "source_name": "claude.dev blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes each AI agent should have its own credentials rather than use a person's access.",
+      "question": "Should each AI agent have its own login, not a person's?",
+      "brief": "On 8 December 2026 Anthropic published Workload Authorization Grant, an open standard built on OAuth and proposed as an IETF draft with engineers from Defakto, Okta, OpenAI and Ping Identity. The problem it names: authorization usually assumes a person is behind each request, so agents working for teams often share one API key or service account. Systems then cannot tell which agent is calling, agents get more access than they need, and cutting off one agent means replacing the key for all of them. Under the standard each agent gets its own short-lived credential from the platform that runs it, swaps it for an access token limited to its own permissions, can be traced across systems, and can be cut off alone. Datadog and PostHog support it in their MCP servers, and CVS Health uses it with Anthropic's managed agents. It is still a draft, support is in beta, and the page gives no adoption figures. The day before, Cursor made its agents act with the access of the person steering them.",
+      "source": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source_name": "Anthropic, December 2026"
+    },
+    {
+      "motion": "This house believes engineers should stop worrying about the token cost of AI agents.",
+      "question": "Should engineers stop worrying about what AI agents cost in tokens?",
+      "brief": "OpenRouter, a service that routes requests to many AI models, published its State of AI report in December 2026, with data to 30 November. Tokens through its service rose 25 times in a year, to 3.13 quadrillion, and agent-like API keys sent 79% of tokens in November, up from 19% a year earlier; agent requests averaged about 24 times the tokens of human ones. The average price per million paid tokens fell 84%, from $0.88 in January to $0.14 in November; the report credits about a third of the fall to prompt caching and much of the rest to traffic moving to cheaper open-weight models. Paid spend still grew 8.4 times over the year, though it stalled from early October while tokens kept growing. Closed models took nearly three quarters of spend. Caveats in the report: OpenRouter is not the whole market, \"agent\" describes how a key behaves rather than who is behind it, and billed spend can differ from list prices.",
+      "source": "https://openrouter.ai/state-of-ai/2026",
+      "source_name": "OpenRouter, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes AI agents should be given goals to pursue rather than tasks to finish.",
+      "why": "How much judgment to hand an agent; the source lists both promise and risks."
+    },
+    {
+      "motion": "This house believes agent pipelines should check only the finished work, not every step.",
+      "why": "Concrete harness trade-off with measured costs."
+    },
+    {
+      "motion": "This house believes each AI agent should have its own credentials rather than use a person's access.",
+      "why": "Identity and accountability for agents; contrasts with Cursor's model."
+    },
+    {
+      "motion": "This house believes engineers should stop worrying about the token cost of AI agents.",
+      "why": "Prices fall but spend rises; real engineering trade-off."
+    },
+    {
+      "motion": "This house believes coding agents should run on isolated cloud machines, not developers' laptops.",
+      "why": "Too close to an earlier sandbox motion."
+    }
+  ],
+  "why": "Goals versus tasks is a judgment question engineers split on, and the source states risks plainly."
+}
