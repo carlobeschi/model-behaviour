@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes code review by several different AI models is worth the extra cost.",
+    "question": "Is code review by several different AIs worth the extra cost?",
+    "brief": "On 30 November 2026 GitHub explained how Copilot code review now works: several smaller, independent AI reviewers on complementary models read each pull request in parallel, and their findings are merged by voting or by an agent that reconciles them. Lite uses four GPT-5.6 Luna reviewers; Balanced three GPT-6.1 Sol reviewers merged by GPT-6 Astra; the new Max tier mixes four Sol, two Claude Opus 5.5 and two Astra reviewers. In live results Lite had 69% precision and 57% recall at a median $0.19 and 4 minutes; Balanced 75% and 61% at $1.18 and 4 minutes; Max 73% and 67% at $7.90 and 12 minutes, with about twice as many findings to read. Developers addressed 59.9%, 70.0% and 76.3% of critical findings. On a benchmark, mixing Sol and Opus raised the critical-bug catch rate from 61.3% to 66.2%. GitHub says each model has blind spots and that repeating one model brings diminishing returns after about three runs. The figures are a snapshot and will change.",
+    "source": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "source_name": "GitHub Blog, November 2026"
+  },
+  "backup": {
+    "motion": "This house believes experienced engineers should stop writing small pieces of code by hand.",
+    "question": "Should experienced engineers stop writing small bits of code by hand?",
+    "brief": "On 30 November 2026 the programmer George Hotz, founder of tinygrad, wrote a post titled \"AI is Now Smarter than Me\". He says OpenAI's Astra 6.2 is the first model he has seen beat him at \"programming micro\", small blocks of code, where it \"often writes a better solution than I would\". On a university assignment, Astra was the only model to fail none of the hidden tests, with code about a third the length of the other models'. He says Gemini Neon is the first model that can outperform him at writing GPU kernels, and that Fable 5.2 directing several Opus instances built a server that performed better than he could, \"at least with any sort of time control\". He runs open models on his own machines and expects \"something local that's clearly smarter than me in a year or two\". The post does not say what work he will keep for himself, and his blog's footer describes it as \"a home for poorly researched ideas\".",
+    "source": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "source_name": "the singularity is nearer (blog), November 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI bug-finding needs formal reasoning checks to be trusted, not just a model's judgment.",
+      "question": "Should AI bug-finders have to prove bugs, not just judge code?",
+      "brief": "On 30 November 2026 AWS announced Project Code Confidence (Project C2), which combines large language models with automated reasoning. It reads code and documentation, tries to prove that the system works as intended, and treats each mismatch as either its own misunderstanding, which it refines, or a real bug. For each bug it writes a reproducing test, rates severity, and develops and tests a fix. AWS says it found more than 800 bugs across 22 popular open-source projects, such as nine thread-safety bugs in a Rust profiling library and a Raft store where a leader may revoke leases it no longer owns. AWS argues that even frontier models cannot reliably diagnose subtle distributed-systems bugs alone, because of the number of possible execution orders, but gives no comparison figures. The page gives no false-positive rate or count of fixes accepted upstream, says the bugs are mostly not security issues, and that access is limited to select customers.",
+      "source": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+      "source_name": "About Amazon, November 2026"
+    },
+    {
+      "motion": "This house believes a coding tool owned by an AI lab cannot stay neutral between rival models.",
+      "question": "Can a coding tool owned by an AI company stay fair to rival models?",
+      "brief": "On 30 November 2026 Engadget reported that Cursor, the AI coding editor that SpaceX acquired in August, has been renamed Grok Build. Its makers say they rewrote the product from scratch; it is described as 3 to 10 times faster with a more responsive interface, and teammates can now work with agents in the same project. The terminal tool supports models from Anthropic and Google and some open-weight models. OpenAI had planned to cut off Cursor's access to its models on 12 November, then extended it temporarily without saying for how long. From 7 December users outside the editor must tag @Build instead of @Cursor in Slack and GitHub, while existing command-line and API automations keep working. The article includes no user reactions.",
+      "source": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+      "source_name": "Engadget, November 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes code review by several different AI models is worth the extra cost.",
+      "why": "Rich numbers on cost versus recall; a real buying decision for teams."
+    },
+    {
+      "motion": "This house believes experienced engineers should stop writing small pieces of code by hand.",
+      "why": "About human skill, the kind that splits; first-hand from a known programmer."
+    },
+    {
+      "motion": "This house believes AI bug-finding needs formal reasoning checks to be trusted, not just a model's judgment.",
+      "why": "Proof versus judgment, with a concrete AWS system."
+    },
+    {
+      "motion": "This house believes a coding tool owned by an AI lab cannot stay neutral between rival models.",
+      "why": "Vendor neutrality after a big acquisition."
+    },
+    {
+      "motion": "This house believes frontier labs should agree on a shared measure of model intelligence.",
+      "why": "Policy rather than engineering."
+    }
+  ],
+  "why": "Copilot's own numbers give both sides a real argument about paying for many reviewers."
+}
