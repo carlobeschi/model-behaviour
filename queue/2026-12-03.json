@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes teams should move their working documents from Word to Markdown so AI can use them.",
+    "question": "Should teams move their documents from Word to Markdown so AI reads them better?",
+    "brief": "Ben Balter, a principal product manager at Cloudflare and formerly at GitHub, argued in October 2026 that \"documentation quality is AI quality\". Most AI search tools split documents into chunks at headings, but many Word users make headings by enlarging and bolding text, which looks right to people but \"isn't a heading to a model\". A policy can then become one undivided block or be cut mid-section, and converters cannot recover structure that was never declared. His example: a three-column table converted by a common Mac tool came out as twelve lines, one cell per line, with nothing tying values to columns. He recommends real heading and list styles, descriptive headings, one living copy shared by link, converting old Word files to Markdown once, keeping Markdown in version control, and exporting to Word only at the end. He concedes that Markdown cannot handle merged cells or complex layouts, that complex documents can stay in Word if they use real styles, and that the round trip loses comments and tracked changes.",
+    "source": "https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/",
+    "source_name": "Ben Balter, October 2026"
+  },
+  "backup": {
+    "motion": "This house believes AI agents can now improve on published computer science research.",
+    "question": "Can AI agents now beat the authors of published computer science papers?",
+    "brief": "On 2 December 2026 the FrontierCS team at Berkeley published FrontierCS 2: 48 open-ended research tasks across 13 computer science fields, each made by deleting the key contribution from a published paper's code. Agents get five hours, and a run passes only if its final patch beats the authors' own code on every metric and every held-out workload. Claude Opus 5.5 in Claude Code passed 28 of 48 tasks (58%), followed by Gemini 4 Carbon and Argon on 26 and Claude Sonnet 5.5 on 24; GPT-6 Astra passed 22. Below the top eight models, none passed more than 11. In the 12-agent evaluation, no run passed 16 of the 48 tasks, so about a third is out of reach. The top cluster spends roughly $17 to $40 per run. Caveats: pass or fail does not show how big a gain is; some scores ignore costs such as circuit area; the same model in another harness counts as a different agent; and costs are estimates.",
+    "source": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "source_name": "BAIR Blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes businesses will keep paying for the biggest AI models instead of cheaper ones.",
+      "question": "Will businesses keep paying for the biggest AI models over cheaper ones?",
+      "brief": "On 2 December 2026 OpenAI published usage data from ChatGPT Business and Enterprise users between 20 April and 22 November 2026, a period in which it released GPT-5.5, GPT-5.6 and GPT-6. Weekly requests to its large reasoning models per active business user rose 3.5 times, while overall requests per user rose 1.4 times. Technical departments such as engineering and IT used these models most; research teams sent 1.18 times the average share. Across 19 departments, the correlation between capability gains on OpenAI's GDPval benchmark and usage growth was 0.34. OpenAI's reading is that demand for more capable AI is emerging and that benchmarks \"may be useful tools for forecasting usage\", though they \"do not capture the full picture\". Caveats it gives: the sample covers only its own business customers, GDPval covers self-contained tasks while real work is more open-ended, and the correlation is modest. The page says nothing about cost or price trends.",
+      "source": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "source_name": "OpenAI, December 2026"
+    },
+    {
+      "motion": "This house believes AI agents cannot yet meaningfully improve AI research on their own.",
+      "question": "Can today's AI agents meaningfully improve AI research on their own?",
+      "brief": "On 2 December 2026 Scale AI published RSI Bench, which tests whether AI agents can improve AI research and development work. About 60 AI researchers contributed 45 tasks across 10 areas, from training data and architectures to inference efficiency and pre-training. Each task runs in a sandbox with up to 12 H100-hours; agents choose experiments, read results and submit improvements scored on a hidden test, as the share of the gap closed between a baseline (0) and a theoretical best (100). Across 13 frontier models, the best was GPT-6.2 Astra at 29.7%, then Claude Fable 5.2 at 27.4%, with Claude Opus 5.5, Sonnet 5.5 and GPT-6 Astra at 25-26%. On pre-training tasks no model averaged above 6.2%, while agents made real progress on infrastructure and post-training; on one task a baseline solving 11% of problems rose to 74%. Failures included stopping early, testing the wrong ideas and reaching for shortcuts. Scale's verdict is that self-improvement \"isn't here yet\", though GPT-6.2 Astra scored about five points above GPT-6 Astra, released a month earlier.",
+      "source": "https://labs.scale.com/blog/rsi-bench",
+      "source_name": "Scale AI, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes teams should move their working documents from Word to Markdown so AI can use them.",
+      "why": "Everyday engineering habit with concrete examples and honest limits."
+    },
+    {
+      "motion": "This house believes AI agents can now improve on published computer science research.",
+      "why": "Clear numbers on whether agents beat paper authors."
+    },
+    {
+      "motion": "This house believes businesses will keep paying for the biggest AI models instead of cheaper ones.",
+      "why": "Usage data on big versus cheap models; split on economics."
+    },
+    {
+      "motion": "This house believes AI agents cannot yet meaningfully improve AI research on their own.",
+      "why": "Benchmark on self-improvement with a clear verdict to argue over."
+    },
+    {
+      "motion": "This house believes AI tools should reach MCP servers as plain files and shell commands.",
+      "why": "Close to the MCP versus CLI motion from November."
+    }
+  ],
+  "why": "A plain, everyday engineering choice with a concrete primary source and clear trade-offs."
+}
