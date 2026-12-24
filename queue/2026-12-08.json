@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes a coding agent should be steered by the whole team in a shared channel, not by one owner.",
+    "question": "Should a whole team steer one AI coding agent together in a shared chat?",
+    "brief": "On 7 December 2026 Cursor, now part of Grok Build, made its cloud coding agents \"multiplayer\" by default. Anyone can start an agent by mentioning it in a Slack or Microsoft Teams thread or on a GitHub pull request, and teammates can add context or steer the running agent in the same thread without interrupting it. The agent posts live status, and when it needs clarification or permission it asks the right person in the thread and tells the channel what it is waiting on. Agents run as the teammate currently steering the work, not the person who started it: they use that person's access, send approval prompts privately to them, credit commits and pull requests to them and bill usage to them. Only team members with their own access to the repository can view or steer an agent, and personal secrets and files are no longer loaded, so workflows that relied on them need team-level setup. Admins must switch shared follow-ups on.",
+    "source": "https://cursor.com/changelog/multiplayer-slack",
+    "source_name": "Cursor changelog, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes companies can reasonably trust AI providers' promises not to keep their data.",
+    "question": "Can companies trust AI providers' promises not to keep their data?",
+    "brief": "On 7 December 2026 a university researcher argued that \"zero data retention\" policies from AI inference providers are contractual promises with no evidence that the software enforces them, so customers must \"trust without verification\". He lists incidents: a security firm reported privacy failures at several providers, including on requests marked zero-retention; OpenRouter removed 125 endpoints from zero-retention eligibility; Notion disclosed that Fireworks AI kept data despite a commitment; MiniMax said it had saved and opened links from prompts, some marked zero-retention. His lab's answer, Confine, uses formal proofs that code running in secure hardware cannot handle data in unauthorised ways. One version verifies a small Qwen model end to end; another proves that an unmodified inference engine can only read its model files and write to a private pipe. The caveats he lists are large: one request per enclave, no protection against timing or cache side channels, and proofs that depend on accurate models of the CPU and operating system.",
+    "source": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+    "source_name": "Daniel Kang, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes a tool should pick which AI model handles each step, not the developer.",
+      "question": "Should a tool pick which AI model does each step, not you?",
+      "brief": "On 7 December 2026 GitHub made Copilot Fusion generally available. For each turn of a coding task it picks the models, workflow and reasoning effort: a single model, a cascade in which a cheap model tries first and a judge sends weak results to a stronger one, or a critique in which up to three models from another family review a draft. Developers choose only Standard, High or Max effort. GitHub says that on the Artificial Analysis Coding Agent Index, as of 4 December, Fusion Max ranked first of 17 agents with a score of 60, against 58 for Claude Code with Opus 5.5 at max, at $4.13 per task against $12.61. It usually keeps the same model to avoid cache misses. The claims are GitHub's own, costs use list prices, and GitHub says that on multi-turn conversational tasks no mixed workflow beat the best single model, while on long terminal tasks every cost-optimal setup used several models.",
+      "source": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source_name": "GitHub Blog, December 2026"
+    },
+    {
+      "motion": "This house believes AI tools should let customers take their context to rival tools.",
+      "question": "Should AI tools let you take your context to a rival tool?",
+      "brief": "On 7 December 2026 OpenAI, Notion, Microsoft and NVIDIA published an open letter on \"interoperable context\": letting customers share their information across whichever AI tools they choose, through common formats and protocols. The letter invites other companies to join in building standards. It proposes adopting and extending existing standards, naming MCP, AGENTS.md, Agent Skills and Agent Plugins, writing new ones where none exist, and adding new kinds of context as they appear. Its arguments: businesses could switch agents without rebuilding their instructions, skills and documents; teams could run several agents from one knowledge base; and users could pick the best tool for each task and change tools as needs change. It also sets limits: not all data should move between tools, and conversation histories, memories, personalisation and internal states may stay private to one agent or platform, while providers may protect their own model and system information. The letter gives no timetable, and no other supporters are named on the page.",
+      "source": "https://interoperable-context.org/letter",
+      "source_name": "Interoperable Context letter, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes a coding agent should be steered by the whole team in a shared channel, not by one owner.",
+      "why": "New default changes who is responsible for an agent; team practice question."
+    },
+    {
+      "motion": "This house believes companies can reasonably trust AI providers' promises not to keep their data.",
+      "why": "Trust versus proof, with named incidents."
+    },
+    {
+      "motion": "This house believes a tool should pick which AI model handles each step, not the developer.",
+      "why": "Automatic model routing versus developer choice, with numbers."
+    },
+    {
+      "motion": "This house believes customers should be able to carry their context between AI tools.",
+      "why": "Open letter with few facts to debate."
+    },
+    {
+      "motion": "This house believes AI tools should let customers take their context to rival tools.",
+      "why": "Portability versus lock-in; stated limits."
+    }
+  ],
+  "why": "Team-steered agents change who is responsible for the work; the changelog states the rules plainly."
+}
