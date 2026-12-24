@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes tools for AI agents should be designed differently from APIs for people.",
+    "question": "Should tools for AI agents be built differently from APIs for people?",
+    "brief": "On 28 November 2026 a developer described redesigning the 155 built-in toolkits of his agent platform for AI rather than human callers. Instead of one function per REST endpoint, he grouped related verbs under one tool with an action parameter, split reads from writes so read-only agents never see write functions, and never let an action default to a write. Default functions fell from 729 to 298; the GitHub toolkit's schema went from 6,670 to 1,658 tokens. In 400 trials on 20 GitHub tasks across five models, 39 functions and 5 functions both passed 93 of 100 first try, with the 5-function version using about a third of the prompt tokens; squeezing to 2 functions dropped to 83, and to 1 function to 79. A strong model stayed at 95-100% whatever the shape, so he advises testing on the weakest model you would use. Caveats: accuracy was tested only on a few toolkits, prompt caching makes schema size matter less in long threads, renames can break existing approval rules, and it is one case study.",
+    "source": "https://www.nijho.lt/post/designing-functions-for-ai/",
+    "source_name": "Personal blog, November 2026"
+  },
+  "backup": {
+    "motion": "This house believes AI has not yet made formal verification practical for ordinary engineers.",
+    "question": "Has AI made proving code correct practical for ordinary engineers yet?",
+    "brief": "Vibecheck was a two-day formal-methods hackathon in San Francisco in early November 2026, written up on 29 November. About 55 programmers with little formal-methods experience built consumer software and tried to prove it correct, mostly in Lean, with about $1,000 of AI tokens each and about 20 experts as judges. The question was whether AI help has made verification approachable for generic engineers; the organisers' short answer is \"not enough\". AI translations into Lean were often unfaithful to the original code; many specifications were weak or wrong, one effectively vacuous; participants overestimated what verified code guarantees; spending more tokens did not correlate with placement; and the models were poor at judging proof quality, so judges lowered many AI-assigned scores. On the other side, some teams fuzzed their translations against the original code and fixed real bugs, and one project was called \"really impressive verification engineering\". The organisers say scoring mistakes are likely, one strong entrant had years of prior experience, and they plan more events in New York, London and Washington.",
+    "source": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+    "source_name": "LessWrong, November 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI should make images by writing code rather than painting pixels.",
+      "question": "Should AI make pictures by writing code instead of generating images?",
+      "brief": "On 28 November 2026 Simon Willison wrote that frontier models released in the second half of 2026 are much better at visual reasoning and design, and that images defined in code, such as SVG, HTML and CSS, 3D models and Blender scripts, are now more useful than output from dedicated image models. His example is a 1970s-style poster about the kakapo parrot, made with Gemini 4 Neon in AI Studio over several prompts. Text in an SVG can be edited directly or in Inkscape or Illustrator, and each element can be changed separately by asking for more code. He lists image-model weaknesses: glitches visible when zoomed in, text drawn as pixels, and flat output. He says dedicated image models still win at photorealism and are good at editing while keeping details across turns. Caveats he notes: AI Studio could not render the SVG, so the model could not see its own errors without his help, and taste in the result is subjective.",
+      "source": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source_name": "Simon Willison's weblog, November 2026"
+    },
+    {
+      "motion": "This house believes agents should write small programs instead of calling tools one at a time.",
+      "question": "Should AI agents write little programs instead of calling tools one by one?",
+      "brief": "On 28 November 2026 a backend developer explained \"code mode\": instead of one tool call per turn, the model gets a single code tool and writes JavaScript that calls the tools inside a sandbox, so only the program's return value comes back. Cloudflare proposed it in September 2025 (\"LLMs have seen a lot of code. They have not seen a lot of tool calls\"), and Anthropic published a similar approach that November. In his test of 20 GitHub issue reads, code mode returned 90 tokens to the model while the raw results, 17,783 tokens, never entered context; the direct loop took 21 turns against 2, and about 415,700 input tokens against 37,200. Anthropic's cited numbers are mixed: on a 75-tool benchmark, billed input fell about 38% with no change in accuracy, but on another benchmark scores were unchanged and cost rose about 8%. The risks: the sandbox must block network, files and environment, an infinite loop can stall the runtime, and a failed run loses its return value. For about two calls or fewer, direct calls are cheaper.",
+      "source": "https://saybackend.com/blog/code-mode-explained/",
+      "source_name": "SayBackend, November 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes tools for AI agents should be designed differently from APIs for people.",
+      "why": "Hands-on engineering with a 400-trial test; real design choice."
+    },
+    {
+      "motion": "This house believes AI has not yet made formal verification practical for ordinary engineers.",
+      "why": "About human skill and understanding; honest event report."
+    },
+    {
+      "motion": "This house believes AI should make images by writing code rather than painting pixels.",
+      "why": "Practical workflow choice from a well-known practitioner."
+    },
+    {
+      "motion": "This house believes agents should write small programs instead of calling tools one at a time.",
+      "why": "Agent architecture trade-off with numbers both ways."
+    },
+    {
+      "motion": "This house believes teams should trust their own private evals over public benchmarks.",
+      "why": "Primary post did not load (redirect loop)."
+    }
+  ],
+  "why": "An engineering design choice with a real test that gives numbers to both sides."
+}
