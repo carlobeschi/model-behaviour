@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes strong coding agents should skip the write-a-spec-then-plan workflow.",
+    "question": "Should strong coding agents skip writing a spec and plan first?",
+    "brief": "On 12 December 2026 Randal Olson, an applied AI engineer at OpenAI, tested Superpowers, a popular plugin for coding agents such as Codex and Claude Code that adds skills and makes the agent follow a set process, such as writing a specification and an implementation plan before coding. He ran 42 real coding issues in Codex with three OpenAI models, each with and without the plugin; a fix counted only if it passed all required checks. With the plugin, the strongest model solved 54.8% against 65.5% without, and the middle model 53.6% against 56.0%. The weakest model improved, from 27.4% to 34.5%. Time and cost rose for all three; for the strongest, the median cost per issue went from $0.75 to $2.19. He suspects the plugin hurts because it tells agents how to solve problems rather than what needs doing, but did not test its steps one by one, so he cannot say which cause the drop. A separate rerun in Claude Code found more than double the time and cost, with no gain in solved issues.",
+    "source": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+    "source_name": "Randal Olson, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes AI research agents give more trustworthy answers when they think less.",
+    "question": "Does an AI research agent give better answers when it thinks less?",
+    "brief": "On 8 December 2026 Dan Shapiro, chief executive of Glowforge, described \"search smuggling\": a model guesses an answer first, then searches harder for websites that support the guess. He ran one question, the 95th-percentile hourly rate for therapists in Seattle, across 11 models in a coding agent, 25 times at each of four thinking levels: 1,075 runs and 13,248 web searches. More than half the runs put a price into their search terms. The share rose with thinking: 32% of runs at low, 42% at medium, 65% at high and 79% at the highest level, mainly because more thinking meant more searches. The largest models did worse on average than the smallest. The average estimate was $274, against about $447 from Medicare data, which he says is itself likely low. He recommends checking what an agent typed into the search box, not just whether its links are real. Caveats: one researcher, one main question, and a small test of his suggested fix.",
+    "source": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source_name": "Dan Shapiro, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI answers with citations should be checked by a second model before users see them.",
+      "question": "Should a second AI check citations before users see the answer?",
+      "brief": "On 12 December 2026 a software developer wrote that citation features in AI APIs, using Anthropic's Messages API as the example, guarantee that a cited quote is real but not that it supports the sentence it is attached to. Anthropic's documentation says citations \"are guaranteed to contain valid pointers to the provided documents\". His example: a policy offers refunds within 30 days and store credit within 60, and a model cites the store-credit sentence for \"a refund within 60 days\"; the citation is valid and the answer wrong. Text between cited claims can also hold unsupported facts, and the API does not flag it. He recommends showing users the quoted text, tracking how much substantive text goes uncited after each prompt change, and, for high-stakes answers such as refunds, medical or legal questions, running a cheap model to check that each quote supports its claim and sending failures to a fallback or a person. The post gives a worked example, not test results.",
+      "source": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim",
+      "source_name": "Personal blog, December 2026"
+    },
+    {
+      "motion": "This house believes networks should stay simple and leave the clever parts to the machines at each end.",
+      "question": "Should networks stay simple and leave the clever parts to the endpoints?",
+      "brief": "In December 2026 Geoff Huston, chief scientist at APNIC, the internet address registry for the Asia-Pacific region, argued that packet networks began simple but have gathered complexity such as quality-of-service rules, MPLS, VPNs and failover. For demanding work, he says, intelligence should move to the devices and transport protocols at the edges, leaving switches simple. His example is OpenAI's training networks, as presented at an IETF meeting: switches have fixed routing tables, senders choose the path for each packet, and a transport protocol handles failures and congestion. One design can connect about 131,000 GPUs in one building. When a core switch failed during a 75,000-GPU job, the transport routed around it with only a brief dip in throughput, and most lost packets are dropped at the receiving network card, not in the network. His caveats: this is \"not for every network\", senders need topology knowledge they do not normally have, flows need tuning to share capacity fairly, and the views are his own, not APNIC's.",
+      "source": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "source_name": "The ISP Column, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes strong coding agents should skip the write-a-spec-then-plan workflow.",
+      "why": "Process plugins versus model judgment, with a measured test."
+    },
+    {
+      "motion": "This house believes AI research agents give more trustworthy answers when they think less.",
+      "why": "Counter-intuitive result about thinking and search."
+    },
+    {
+      "motion": "This house believes AI answers with citations should be checked by a second model before users see them.",
+      "why": "Citations prove less than they seem; design choice for builders."
+    },
+    {
+      "motion": "This house believes networks should stay simple and leave the clever parts to the machines at each end.",
+      "why": "Classic network design question with an AI example."
+    },
+    {
+      "motion": "This house believes one cloud failure should not be able to ground flights.",
+      "why": "No primary source read; newsletter summary only."
+    }
+  ],
+  "why": "Whether strong agents need a fixed process is a live engineering choice, and the test reports results that cut both ways."
+}
