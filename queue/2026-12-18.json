@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes a coding model's working style matters more than its benchmark scores.",
+    "question": "Does an AI coder's working style matter more than its benchmark scores?",
+    "brief": "On 17 December 2026 Cognition, maker of the coding agent Devin, explained why it is moving many tasks from Anthropic's Claude Opus 5.5 to Google's Gemini 4 Neon. It randomly routed non-enterprise sessions to Neon, raising its share as confidence grew, used an AI judge to score sessions, and replayed sessions and ran fresh tests on open-source repositories. With Neon, complaints that the agent did more than asked fell 22.1% and complaints of under-delivery 17.3%; frustrated sessions fell 9.4% and user corrections 7.5%; completed tasks rose 4.8% and sessions with a merged pull request 4.4%. Cognition says the two models score similarly on coding benchmarks, Neon does not write better code, and merge and failure rates match; the difference is working style: Neon stays in scope, works around blockers and keeps users informed. Caveats it gives: Opus leads on checking its own work, such as running local tests, and on frontend polish, and live sessions cannot be run on both models, so some comparisons rely on replays.",
+    "source": "https://devin.ai/blog/neon-vs-opus",
+    "source_name": "Cognition blog, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes agent pull requests should be capped at a few hundred changed lines.",
+    "question": "Should agent pull requests be capped at a few hundred changed lines?",
+    "brief": "On 17 December 2026 an engineer published a study of what happens after pull requests merge in 200 popular public repositories. He traced every pull request merged from 1 September to 26 October 2026 for 28 days: 84,589 in all, 66,767 from agents and 17,822 from people. A \"bad merge\" was one later reverted or whose lines a later fix changed: 13.7% for agent pull requests against 7.0% for human ones. Agent pull requests were bigger: 29% changed more than 500 lines, against 15%. Comparing pull requests of similar size in the same repository, the gap shrank to 1.1 points, within the margin of error. He says size explains most of the gap. Human review had no measurable effect on agent pull requests' bad-merge rate, while passing automated checks was linked to about 2 fewer bad merges per 100. He advises keeping agent pull requests small, not merging on failing or pending checks, and focusing review on what checks cannot see. Caveats: the results are associations, two AI models labelled the data unchecked by a person, and about half the flagged cases were real defects.",
+    "source": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "source_name": "Personal blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI agents should be trained to work together, not just made smarter on their own.",
+      "question": "Should AI agents be trained to work together, not just smarter alone?",
+      "brief": "On 17 December 2026 Hugging Face published SmolSwarm, an open recipe for training agents to work together through a shared message board. Each agent gets the same problem, its own sandboxed Python environment and access to the board, with \"no hierarchy or predefined division of labour\". The team fine-tuned a 9-billion-parameter Qwen model on its own successful collaborations. On a benchmark of competition maths problems, four trained agents scored 76.0% using about 75,600 output tokens, while sixteen untrained agents scored 74.6% using about 360,000. Four collaborating agents scored 76% against 65% for a single agent reasoning step by step with the same number of tokens, and on the hardest problems the trained model's lead over the untrained one reached 11.2 points with sixteen agents. Caveats from the authors: it was tested only on competition maths; training used 4,119 filtered examples; requiring agents to share answers removed about a third of correct runs; and a reinforcement-learning follow-up stalled after early steps.",
+      "source": "https://huggingface.co/blog/smolswarm",
+      "source_name": "Hugging Face blog, December 2026"
+    },
+    {
+      "motion": "This house believes personal AI assistants should run on your own computer rather than in the cloud.",
+      "question": "Should your personal AI assistant run on your own computer, not the cloud?",
+      "brief": "In December 2026 Loyal, which makes a private AI assistant app for the Mac, released a 27-billion-parameter model with almost all its weights stored as one of three values, -1, 0 or +1. That shrinks it to 6.16 GB, against 53.8 GB at the usual 16 bits, small enough to run on an ordinary computer, so what users ask stays on their machine. Loyal reports that its version scores higher than the original 16-bit Qwen 3.8 27B on every benchmark it lists: 91.8 against 91.3 on following instructions, 75.0 against 70.8 on calling tools, and 84.2 against 72.8 on an agent task test. It can also run on other computers through a modified version of the open-source llama.cpp. Caveats on the page: this is a first checkpoint and training continues; some comparison figures come from another company's paper and some were rescored by Loyal; multi-turn tool use scored 53.0; and no speed figures are given. The results are Loyal's own.",
+      "source": "https://loyal.ai/6gb",
+      "source_name": "Loyal, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes a coding model's working style matters more than its benchmark scores.",
+      "why": "Benchmarks versus experience, with live data."
+    },
+    {
+      "motion": "This house believes agent pull requests should be capped at a few hundred changed lines.",
+      "why": "Large dataset points to size as the main risk."
+    },
+    {
+      "motion": "This house believes AI agents should be trained to work together, not just made smarter on their own.",
+      "why": "Training for collaboration, with measured results."
+    },
+    {
+      "motion": "This house believes personal AI assistants should run on your own computer rather than in the cloud.",
+      "why": "Privacy versus cloud capability."
+    },
+    {
+      "motion": "This house believes human review adds little to agent pull requests once checks pass.",
+      "why": "Too close to a published motion on letting checks decide what people read."
+    }
+  ],
+  "why": "Whether working style matters more than benchmark scores is a question every team choosing a coding model faces, and the source has live data."
+}
