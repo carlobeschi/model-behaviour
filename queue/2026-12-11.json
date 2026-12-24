@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes Scrum-style sprints no longer fit teams that build with coding agents.",
+    "question": "Do sprints and Scrum still fit teams that build with coding agents?",
+    "brief": "On 10 December 2026 Yehuda Cohen, who works at the cloud consultancy Sela, wrote about how coding agents are changing engineering work for people and for firms. He says Scrum, Kanban and Agile are \"dead, at least as we've traditionally practiced them\", and favours scheduled workstreams with early points where work is joined up. For quality he suggests defining domain models, interfaces and tests early, requiring a human to approve any change to tests with a reason, and possibly relying more on agent review. He lists where agents still struggle: understanding distributed systems, assembling context, user experience, juggling priorities, reinventing existing code and drifting from specifications. He also says newer models work better with \"a light guiding touch\" than with \"rigorous ceremony\". His caveats: some of his advice on testing may \"age like milk\" as agents improve, he doubts current models will fully replace engineers, and he describes the pace of change as exhausting. The post describes one firm's experience and gives no measured results.",
+    "source": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai",
+    "source_name": "Yehuda Cohen, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes old, untouched code deserves as much security checking as new changes.",
+    "question": "Should old, untouched code get as much security checking as new code?",
+    "brief": "In December 2026 GitHub published a scenario: an agent updates a PHP search feature and pastes the user's search text straight into a database query. Normal searches work and every test passes, but someone who types database commands instead of a search term can read data they should not see. The post makes three points: passing tests and plausible code do not mean a change is secure; reading every line is slow and such errors are easy to miss; and checks on pull requests look only at what changed, so a flaw in a file nobody has touched can sit for months or years. It recommends a security review before opening a pull request, scanning on each pull request, and scheduled scans of the main branch for code that has not changed recently. GitHub says it detected over 200 million vulnerabilities from January to October 2026, double the year before, from internal data. The scanning products are GitHub's own; one is in private preview, and its scan of old code samples files within a time budget.",
+    "source": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "source_name": "GitHub Blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI labs should wait 90 days before using a new model to build the next one.",
+      "question": "Should AI labs wait 90 days before using new models to build the next?",
+      "brief": "On 11 December 2026 the AI Futures Project, a research group that forecasts AI progress, responded to a proposal by the podcaster Dwarkesh Patel. He proposed that for at least 90 days a new model may not be used to develop future models, with the clock starting at public release rather than the end of training, and asked Anthropic to start its own 14-day pilot clock at public release. Anthropic's CEO had earlier suggested a legal waiting period of \"perhaps 60 to 90 days initially\". The group supports the idea, saying internal use is the most dangerous kind and public release informs society. Its concerns: 90 days may be too short; public models could speed up others' work; research could be hidden inside training runs; and companies could game \"public release\" with high prices or refusals. On its own forecasts, a 90-day lag from April 2027 would delay a superhuman AI researcher by about three months. It recommends companies adopt 90 days now, and that a law set 9 to 12 months or more.",
+      "source": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal",
+      "source_name": "AI Futures Project, December 2026"
+    },
+    {
+      "motion": "This house believes a team's coding agents should be set up from one shared file, not by each engineer.",
+      "question": "Should a team share one agent setup instead of each engineer having their own?",
+      "brief": "In December 2026 Warp, a developer tools company, published the Open Factory Spec, version 0.1, under the MIT licence. It is a format for describing a \"software factory\", a system of coding agents, as a file kept in version control. A factory.yaml file sets the repositories, defaults and governance for all workers and automations, including a default model and agent harness that individual workers can override, and an optional blueprint describes the wider setup. Warp's reasons: because the setup lives in version control, teams can review changes through pull requests, compare configurations as branches, and commit or roll back after measuring results; proven setups can be shared across projects and teams; and performance can be scored against a team's own tasks, including with a model acting as judge. The spec was written by Warp and is maintained by Warp for now, with the stated aim of opening development to others over time. No other company is named as using it.",
+      "source": "https://github.com/warpdotdev/open-factory-spec",
+      "source_name": "Warp on GitHub, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes Scrum-style sprints no longer fit teams that build with coding agents.",
+      "why": "Team process under agents; engineers hold strong views both ways."
+    },
+    {
+      "motion": "This house believes old, untouched code deserves as much security checking as new changes.",
+      "why": "Where to spend security attention; concrete scenario."
+    },
+    {
+      "motion": "This house believes AI labs should wait 90 days before using a new model to build the next one.",
+      "why": "Policy question with numbers and stated concerns."
+    },
+    {
+      "motion": "This house believes a team's coding agents should be set up from one shared file, not by each engineer.",
+      "why": "Standard setup versus individual choice."
+    },
+    {
+      "motion": "This house believes laws should be checked like code.",
+      "why": "Interesting, but far from engineering practice."
+    }
+  ],
+  "why": "Whether old team rituals survive coding agents is a judgment question, and the source gives a clear position with its limits."
+}
