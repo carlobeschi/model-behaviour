@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes coding agents should look up context as they need it rather than load as much as fits.",
+    "question": "Should coding agents look things up as needed, not load everything?",
+    "brief": "On 9 December 2026 a developer and author argued that flagship context windows have levelled off at about one million tokens: Anthropic, Google and DeepSeek list 1M, and OpenAI lists 1.05M for GPT-6.2 Astra. He gives the costs of going bigger. A 16-bit memory cache for a Llama 3 70B-style model at 1M tokens takes about 328 GB; going from 128,000 to 1M tokens means about 64 times the attention work; and an agent that resends a 500,000-token history 20 times sends 10M input tokens. Quality also falls: a Chroma study of 18 models found reliability dropped as inputs grew, and Gemini 3.7 Flash scored about 78% on one long-context test at 512,000 tokens and 64% at 1M. When the window fills, harnesses must cut, summarise (losing detail) or retrieve, and he says a bigger window only delays that choice: \"context engineering beats context size\". He advises measuring on your own tasks. His forecasts are opinion, and advertised limits often differ from what hosts deliver.",
+    "source": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/",
+    "source_name": "Will Vincent, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes coding agents should start each session fresh rather than recall their past sessions.",
+    "question": "Should coding agents start each session fresh, without memory of past ones?",
+    "brief": "On 9 December 2026 Hugging Face published recall-eval, a test of how well memory tools find answers in coding-agent transcripts, which are mostly tool calls and results rather than chat. It has 676 questions in English, Chinese and Portuguese, across four sets of coding-agent transcripts and two sets of ordinary chats as a control. On the chats, plain keyword search with reranking found the answer in its top eight results 96% of the time. On coding-agent transcripts, keyword search missed the answer entirely in its top 30 for 19% to 33% of questions, and on one set found it in the top eight only 47% of the time. The memory tool funes reached 82% to 92% on the coding sets, but the page says it \"was tuned on this dataset, so it is playing at home here\", and its median reply on one set ran to about 15,600 characters. The authors conclude that coding-agent transcripts are much harder to search than chat, and that tools should report reply size alongside recall.",
+    "source": "https://huggingface.co/blog/recall-eval",
+    "source_name": "Hugging Face blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes AI agents should move on to other work while slow tools run, rather than wait.",
+      "question": "Should AI agents do other work while slow tools run, instead of waiting?",
+      "brief": "On 9 December 2026 Anthropic released async tools for Claude, generally available in its Messages API and in public beta in its Managed Agents service. Normally an agent waits for every tool result before continuing. With async tools, the application tells Claude that a result will come later, and Claude moves on. Anthropic's example: asked to run a 20-minute test suite and write unrelated release notes, Claude writes the notes while the tests run, then looks into any failures when results arrive. In Managed Agents, Claude and its sub-agents can keep working during tool runs and answer the user's messages meanwhile. The page lists limits: the feature helps only when there is other work to do during a tool call; it needs Claude Opus 4.8 or newer; and on Amazon Bedrock, Google Cloud and Microsoft Foundry it is available only in the Messages API. The page gives no figures on time saved or on how often switching between tasks causes mistakes.",
+      "source": "https://claude.com/resources/articles/async-tools",
+      "source_name": "Anthropic, December 2026"
+    },
+    {
+      "motion": "This house believes developers should run coding agents on cloud workstations rather than their own laptops.",
+      "question": "Should coding agents run on cloud machines rather than developers' laptops?",
+      "brief": "On 8 December 2026 the company behind Ringleader, a free desktop app for running and tracking coding agents such as Claude Code and Codex, set out the problems it addresses. Agents often run on the developer's laptop, which holds SSH keys, cloud credentials and VPN access; approving every command slows developers down, and turning approvals off is risky. Tracking many agents is also hard, since each sits in its own terminal tab and agents waiting for input are easy to miss. Ringleader offers one list of agent sessions with those needing input first, phone access, sessions shared with teammates, and cloud workstations that keep running after the laptop sleeps. Its isolated workstations attach API keys to outgoing requests so the key is not stored on the machine. It cites a JetBrains survey in which 68% of more than 15,000 developers use coding agents at work daily. Caveats on the page: it is the company's own marketing, some features are still to come, cloud machines are billed to the user's cloud account, and keys placed on a workstation by hand can still be read.",
+      "source": "https://ringleader.dev/blog/introducing-ringleader/",
+      "source_name": "Ringleader blog, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes coding agents should look up context as they need it rather than load as much as fits.",
+      "why": "Context engineering versus bigger windows; clear numbers."
+    },
+    {
+      "motion": "This house believes coding agents should start each session fresh rather than recall their past sessions.",
+      "why": "Agent memory is hard to search; a real design choice."
+    },
+    {
+      "motion": "This house believes AI agents should move on to other work while slow tools run, rather than wait.",
+      "why": "Waiting versus multitasking agents."
+    },
+    {
+      "motion": "This house believes developers should run coding agents on cloud workstations rather than their own laptops.",
+      "why": "Laptop versus cloud for agents holding real credentials."
+    },
+    {
+      "motion": "This house believes AI agents should get their own work accounts like a new hire.",
+      "why": "Too close to the agent identity motion of 9 December."
+    }
+  ],
+  "why": "How much an agent should carry in its context is a daily engineering choice, and the source gives costs on both sides."
+}
