@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes that once a product has many users, the users decide what counts as a bug.",
+    "question": "Once a product has many users, do they decide what counts as a bug?",
+    "brief": "On 13 December 2026 Sean Goedecke, a staff software engineer at GitHub, argued that bugs are \"socially constructed\". Speed is a fact about a program, he writes, but whether it has a bug depends on the relationship between the program and the people who use and maintain it. Who decides changes with size. On a small project the developer decides, since they are often the only user. On bigger projects the users decide: developers can still choose what the program does, but if they answer that something is \"not a bug, it's a feature\", users conclude it will not be fixed. In large companies the owners, often managers, decide, including which users matter more. His examples include an onboarding flow that hid settings users could not change, which was reverted because users needed to see what they could not do, and Linux, where only skilled users' expectations count. Some bugs are obvious, such as crashes or a server error at login. He says bug-free code is impossible but cutting bugs is still worthwhile, and invites disagreement.",
+    "source": "https://www.seangoedecke.com/software-bugs-are-socially-constructed/",
+    "source_name": "Sean Goedecke, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes companies running their own AI models should write their own serving optimisations rather than rely on open-source engines.",
+    "question": "Should companies hand-build AI serving speed-ups rather than use open-source engines?",
+    "brief": "On 12 December 2026 an engineer argued that AI agents make it much cheaper to copy a known speed-up for running AI models, so the advantage of being first fades faster. His example: an agent roughly doubled single-request generation speed for DeepSeek-V4.1-Flash on Nvidia Blackwell GPUs in a day, for a few hundred dollars of API calls, matching a hand-tuned path in the open-source engine SGLang that took 54 days. AMD is using its own agent to rewrite SGLang code for its GPUs. He concludes that general optimisations become common property quickly, while those tied to a company's own traffic, hardware and speed targets last longer; open engines such as SGLang and vLLM are strong starting points that companies may fork. His illustration: on a $100,000-a-day bill, a 10% saving is worth about $600,000 for a two-month head start, but $900,000 if tuned to your own traffic. Caveats he gives: the dollar figures are hypothetical, the DeepSeek result is one example, and optimising the wrong target can hurt users.",
+    "source": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+    "source_name": "Personal blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes people should let an AI agent click and type across their desktop apps.",
+      "question": "Should you let an AI agent click and type across your desktop?",
+      "brief": "On 14 December 2026 OpenAI launched Skydive in the ChatGPT desktop app for Mac, adding Windows on 18 December. It watches the user's screen and clicks, types and moves between apps, taking instructions by voice or text, and the user can change direction while it works. OpenAI says it responds 17 times faster than its earlier computer-use feature on the default tier and 26 times faster on the fastest; on the OSWorld 2.1 benchmark, tasks take about two minutes instead of eleven, with similar accuracy. It streams live video of the desktop and voice audio rather than sending repeated screenshots, and OpenAI says these are not stored. Safeguards check actions in real time and can block them; it pauses for review before actions such as sending messages or deleting files, and the user can take back control by moving the mouse. Limits on the page: speed depends on how fast apps respond, access depends on plan and region, and use counts against existing limits.",
+      "source": "https://openai.com/index/meet-skydive/",
+      "source_name": "OpenAI, December 2026"
+    },
+    {
+      "motion": "This house believes a team's own past bugs are a better test of an AI reviewer than public benchmarks.",
+      "question": "Are your own past bugs a better test of AI review than benchmarks?",
+      "brief": "In December 2026 Anthropic released /eval-builder in public beta, a Claude Code command that tests its AI code review on a team's own history. It finds past pull requests that introduced a bug later fixed, plus similar healthy ones, and the team checks each. The review then runs on each pull request as it was when merged, three times at high effort by default, and reports recall, how many known bugs it caught, and noise, how many comments it made on healthy pull requests. A first run on a public repository caught 3 of 4 bugs and made 4.1 comments per healthy pull request, 0.3 of them marked important. Teams can then add rules to a review file and rerun. The documentation advises at least 20 buggy pull requests for steady scores, running twice to see chance variation, keeping the model and test set fixed, and holding back a third of the set as a final check. Runs count towards usage, and scores for the managed GitHub review can differ.",
+      "source": "https://code.claude.com/docs/en/eval-builder",
+      "source_name": "Claude Code docs, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes that once a product has many users, the users decide what counts as a bug.",
+      "why": "Who decides what is a bug: a judgment question developers argue about."
+    },
+    {
+      "motion": "This house believes companies running their own AI models should write their own serving optimisations rather than rely on open-source engines.",
+      "why": "Build versus use open engines, with an agent-made speed-up."
+    },
+    {
+      "motion": "This house believes people should let an AI agent click and type across their desktop apps.",
+      "why": "How far to trust an agent driving your computer."
+    },
+    {
+      "motion": "This house believes a team's own past bugs are a better test of an AI reviewer than public benchmarks.",
+      "why": "How to judge an AI reviewer before trusting it."
+    },
+    {
+      "motion": "This house believes formal proofs of code correctness are ready for everyday use.",
+      "why": "Too close to two earlier formal-methods motions."
+    }
+  ],
+  "why": "A plain, arguable question about who defines software quality, from a clear primary essay."
+}
