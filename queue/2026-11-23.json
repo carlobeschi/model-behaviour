@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes replacing experienced engineers with AI is making big systems less reliable.",
+    "question": "Is replacing experienced engineers with AI making big systems break more often?",
+    "brief": "On 17 November 2026 a former Stripe engineer published a blog post arguing that complex systems keep working only because \"smart people who give a shit\" patch and work around their flaws. He uses ACH bank transfers as the example: a system \"just barely good enough to function\" that still \"usually works great\". He lists failures from the week before: a Microsoft 365 outage, an FAA national ground stop (13 November), a United Airlines technology issue (16 November), a \"temporary degradation\" of an NSA network and an Apple services outage caused by an internal update (both 17 November), and outages at several large US banks. He says these were reported as unrelated and not caused by AI, then adds \"I guess that depends on how you look at it.\" His claim is that many of these people have been laid off and that AI \"isn't smart, and it doesn't give a shit\". He also says he has no inside information about any of the outages, gives no layoff figures, and admits there are exceptions.",
+    "source": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
+    "source_name": "VioletPixel blog, November 2026"
+  },
+  "backup": {
+    "motion": "This house believes one curator agent, not the working agents, should keep a company's shared knowledge.",
+    "question": "Should only one dedicated agent edit the knowledge all the other agents use?",
+    "brief": "On 21 November 2026 LangChain's CEO Harrison Chase described a \"knowledge factory\": the system that collects and maintains what a company knows so its agents can do the work its way. He splits that knowledge into skills (how tasks are done, often never written down), domain knowledge (facts about products, customers and competitors) and data-access guidance (which source to query and how). His design lets working agents flag knowledge that is wrong or missing, but not fix it. A separate curator agent runs on a schedule, reads the flags, agent traces, Notion and Slack, and updates the store. His reason: fixing knowledge needs deep understanding, and agents editing it while chasing their own goals leave it \"unruly and full of contradictions\". His example: an agent noticed a renamed BigQuery column, worked around it and flagged it, and that night the curator updated two skills. The post gives no measured results; it says the approach is being tried with a few customers and that no standard for storing this knowledge has emerged.",
+    "source": "https://langchain.com/blog/knowledge-factory",
+    "source_name": "LangChain, November 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes people should pay for the mistakes their AI agent makes with their money.",
+      "question": "Should people pay for mistakes their AI agent makes with their money?",
+      "brief": "American Banker reported on 2 November 2026 that Wells Fargo appears to be the first bank to require customers to prove they have switched off an AI agent's access to their accounts. From 24 November 2026, customers are liable for an agent's activity unless they can show evidence that they revoked it; telling the agent to stop is not enough on its own. The article gives no figures on how many customers use agents or how much money is involved. It quotes a consultant at Wolters Kluwer who raises the opposite case: a customer could give clear instructions and keep evidence, and the agent could still \"go rogue\" or act on an ambiguous instruction. Her question is \"what happens then?\" The article does not say what other banks do. The bank's side is that the customer chose the agent and gave it access; the critics' side is that the customer cannot fully control what the agent does.",
+      "source": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents",
+      "source_name": "American Banker, November 2026"
+    },
+    {
+      "motion": "This house believes the popular charts of AI progress overstate what AI can do in real work.",
+      "question": "Do the popular AI progress charts overstate what AI can do at real work?",
+      "brief": "In November 2026 the author Ramez Naam compared benchmark charts of AI progress with real-world task-length data reported from inside OpenAI and Google. METR's benchmark chart shows models completing tasks of about 4 hours at 80% success by early 2026. The real-world figures he cites, at 80% success, are about 9 minutes at Google and 16 minutes at OpenAI (12 raw). He calculates that benchmark-based estimates overstate these by 36 to 48 times, and that the gap grew between June and October 2026 (from 53x to 165x in his central case). He says the charts are accurate for their own benchmarks, that some gap with messier real work was expected, and that Anthropic's real-world data is largely missing, so Anthropic may be further ahead. He also concedes that the trend is not clearly exponential, that some real tasks may be impossible or ambiguous, and that he may be wrong. His conclusion is that he sees no sign of runaway self-improvement in the data.",
+      "source": "https://www.rameznaam.com/p/the-most-important-charts-in-ai-are",
+      "source_name": "Ramez Naam, November 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes replacing experienced engineers with AI is making big systems less reliable.",
+      "why": "About judgment and caring, the kind of motion that splits; concrete outage list."
+    },
+    {
+      "motion": "This house believes one curator agent, not the working agents, should keep a company's shared knowledge.",
+      "why": "Clear design choice between two defensible options, from LangChain's own post."
+    },
+    {
+      "motion": "This house believes people should pay for the mistakes their AI agent makes with their money.",
+      "why": "Real bank rule with a live date; liability splits people."
+    },
+    {
+      "motion": "This house believes the popular charts of AI progress overstate what AI can do in real work.",
+      "why": "Numbers-heavy dispute about benchmarks versus real work."
+    },
+    {
+      "motion": "This house believes AI incidents now come more from messy codebases than from attackers.",
+      "why": "Engineering, but the source is a social post with no primary data."
+    }
+  ],
+  "why": "An engineering motion about human judgment and care, with dated, concrete outages from the primary post."
+}
