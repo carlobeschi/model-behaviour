@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes one coding agent beats a team of agents when both get the same budget.",
+    "question": "Does one AI agent do better work than a team of agents?",
+    "brief": "On 24 November 2026 the research group Paradigm 3 published over 1,100 runs comparing single agents with teams of 2, 4 and 8 agents on four long coding tasks, including reimplementing git in Zig. Models included Claude Opus 5.5, Sonnet 5.5 and GPT-6.1 Sol and Terra; most runs gave the whole team 8 million tokens, split evenly. Teams of 8 finished 3 to 16 times sooner, but at 8M tokens they scored about 7% lower than a single agent on tasks not already near the ceiling. At 32M tokens on the git task, a team of 8 Sol agents passed 93.2% of tests against 83.7% for one agent. But a single agent that restarted with a fresh context eight times scored 97.0%, beating every team of 8. The authors think long single sessions degrade as context piles up. Their conclusion: swarms are faster but not better on quality. Caveats: budgets were about 100 times smaller than some lab runs, and the restart test was done on one task only.",
+    "source": "https://www.paradigm3.org/research/swarms",
+    "source_name": "Paradigm 3, November 2026"
+  },
+  "backup": {
+    "motion": "This house believes coding tools should collect usage data only after users opt in.",
+    "question": "Should coding tools ask before collecting any usage data?",
+    "brief": "T3 Code, an app for running coding agents such as Claude Code and Codex, documents what telemetry it sends. Product events go through its own endpoint to PostHog and include the provider, model, reasoning effort, permission mode, request results, duration and token counts. Events carry hashed identifiers for the user's T3 account, their OpenAI and Claude accounts when signed in, and a random device ID, which the page says helps count how many installations one person uses. Relay traces, used to diagnose connections, can include the machine's name and error messages that may quote values the app was handling. The page lists what product events never include: prompts, responses, file contents and auth tokens. Users can switch most of it off with an environment variable, and admins with a managed policy, but the browser app and mobile relay traces have no toggle. The page does not say whether telemetry is on by default.",
+    "source": "https://github.com/pingdotgg/t3code/blob/main/docs/user/telemetry.md",
+    "source_name": "T3 Code docs, November 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes engineers now get hired more for what they publish than for their CVs.",
+      "question": "Do engineers now get hired for what they share publicly, not their CVs?",
+      "brief": "On 17 November 2026 a software engineer who receives hundreds of CVs a month wrote that most now arrive with near-identical AI-generated emails, and that it is harder than ever to find candidates who seem to be trying. Her advice is \"two steps\": do good work, then make sure people know about it. A project worth doing takes weeks or months, teaches something most peers don't know, and is something you find genuinely interesting; projects built only to look impressive often fail because experts can tell. To make work known she suggests small meetups of 10 to 20 people, real contributions to open source, posts that explain design choices and dead ends, and sending them to friends and mentors. She says the well-known engineers she knows are approached with roles instead of applying. She also admits that time and luck matter a lot, and that the advice needs an outgoing streak many engineers don't have.",
+      "source": "https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good",
+      "source_name": "Approach with Alacrity, November 2026"
+    },
+    {
+      "motion": "This house believes a big model should plan the work and a cheaper model should do it.",
+      "question": "Should a big AI plan the work while a cheaper AI does it?",
+      "brief": "On 23 and 24 November 2026 Google added an Orchestrator Settings panel to Antigravity, its coding agent app, letting users pick the planner and the executor model separately, each with its own effort level. The planner plans the work, makes design decisions and reviews the result; the executor runs searches, edits, builds and tests. Google's example pairs Gemini 4 Neon as the planner with the faster Gemini 4 Hydrogen as the executor, and says a larger orchestrator with a cheaper executor gives high quality for fewer tokens. The same update added live checklists for long tasks and reset Gemini quotas for everyone. The report gives no measurements of quality or cost for the split setup.",
+      "source": "https://www.testingcatalog.com/google-adds-task-checklists-to-antigravity-and-carbon-for-pro/",
+      "source_name": "TestingCatalog, November 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes one coding agent beats a team of agents when both get the same budget.",
+      "why": "Large, careful study with numbers for both sides; a live choice for teams."
+    },
+    {
+      "motion": "This house believes coding tools should collect usage data only after users opt in.",
+      "why": "Privacy versus product data, with a concrete tool's own docs."
+    },
+    {
+      "motion": "This house believes engineers now get hired more for what they publish than for their CVs.",
+      "why": "About human judgment in hiring, the kind that splits."
+    },
+    {
+      "motion": "This house believes a big model should plan the work and a cheaper model should do it.",
+      "why": "Practical setup choice now offered in Antigravity."
+    },
+    {
+      "motion": "This house believes AI agents now help attackers more than defenders.",
+      "why": "Primary report not reachable (Ars Technica blocked)."
+    }
+  ],
+  "why": "A large matched-budget study gives both sides real numbers on single agents versus swarms."
+}
