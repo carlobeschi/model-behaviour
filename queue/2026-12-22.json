@@ -1,0 +1,56 @@
+{
+  "pick": {
+    "motion": "This house believes software teams should drop long-term roadmaps now that AI builds faster than they can plan.",
+    "question": "Should software teams drop long-term roadmaps now that AI builds so fast?",
+    "brief": "On 21 December 2026 Boris Cherny, who says he started the Claude Code team at Anthropic, wrote that \"we are entering the software singularity: the point at which software becomes faster to build than to plan\". His evidence: the length of task a model can finish alone grew from about 50 minutes in March 2025 to roughly 30 to 40 hours; Claude wrote a low single-digit share of Anthropic's merged code when Claude Code launched in February 2025 and writes nearly all of it now; and Google's share of new AI-written code roughly tripled to about three quarters in a year and a half. His team's six-month roadmaps began finishing in one month, so it gave up long-term roadmapping: it now sets a goal, agrees an approach and lets people and sub-teams decide how to reach it. His caveats: some large infrastructure projects still take months; coordination with non-engineering teams slows things; steering the model to correct, coherent output still takes significant human effort; and one bug passed every check and left Claude forgetful for two weeks.",
+    "source": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "source_name": "Boris Cherny, December 2026"
+  },
+  "backup": {
+    "motion": "This house believes developers should be able to steer coding agents from their phones.",
+    "question": "Should developers steer their coding agents from their phones?",
+    "brief": "On 21 December 2026 Google released Antigravity mobile, an Android and iOS app for managing coding agents. Developers can watch agents work, answer their questions, send follow-up instructions and approve actions with one hand. They can review code changes, file edits and test results, approve or deny terminal commands and checks before code is pushed, and comment on an agent's plan. Push notifications arrive when an agent is blocked or finished, even on a locked phone. Agents can run in Google-managed cloud environments, so no laptop is needed, or the phone can steer a paired desktop app or command-line tool over an encrypted connection. A dashboard shows what needs input, what is running and what has finished. Limits on the page: sign-in needs a personal Google account or an eligible Workspace account, Gemini Enterprise accounts are not eligible, and the app is not available in the European Economic Area, the UK or Switzerland. The page does not mention merging code from the phone.",
+    "source": "https://antigravity.google/blog/antigravity-mobile/",
+    "source_name": "Google Antigravity blog, December 2026"
+  },
+  "reserves": [
+    {
+      "motion": "This house believes that when an AI model gets a fact wrong, engineers should blame the prompt before the model.",
+      "question": "When AI gets a fact wrong, should engineers blame the prompt first?",
+      "brief": "On 21 December 2026 Ian Barber argued on his blog that some of a model's factual errors come from failing to look a fact up, not from lacking it: learning facts also means learning where to find them. He cites a Google and Technion paper in which turning reasoning on let Gemini and Qwen models reach answers that were otherwise \"effectively unreachable\". In his own small test, a model asked where Seattle is \"located in\" said Washington about 81% of the time, but only about 7% when asked where it \"can be found in\"; adjusting the model's internal activations raised that to about 40%. In a synthetic product catalogue, a short warm-up on part of the data let a small model answer over 80% correctly about products it had not trained on, against under 8% without. He also cites a study where brief training on bracket patterns saved at least 21 billion of 84 billion training tokens. His caveats: most experiments are small or synthetic, he calls his model \"tiny and dumb\", and his replications are informal.",
+      "source": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+      "source_name": "Ian Barber, December 2026"
+    },
+    {
+      "motion": "This house believes companies should send sensitive AI work only to servers whose operators cannot read it.",
+      "question": "Should sensitive AI work go only to servers whose operators can't read it?",
+      "brief": "On 21 December 2026 OpenRouter, a service that routes requests to many AI providers, announced encrypted inference. Adding a tag to a request sends it only to providers that run the model inside a trusted execution environment: hardware-isolated memory that the provider's own staff cannot read. At launch it covered 16 open models from four providers, including DeepSeek V4.1 Flash, GLM, Kimi and Gemma 4. Providers set their own prices, OpenRouter adds no surcharge, and the time to the first word of an answer is somewhat longer than usual. OpenRouter says it does not store prompts or answers for these requests. The page lists what it does not protect: OpenRouter itself sees requests in plain text before sealing them, so this is not encryption from the user's device; the hardware check shows what software is running, not that it is correct; there is no fallback, so a request fails if no sealed server is available; and most leading closed models do not yet run this way.",
+      "source": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+      "source_name": "OpenRouter blog, December 2026"
+    }
+  ],
+  "on_no_split": "run",
+  "shortlist": [
+    {
+      "motion": "This house believes software teams should drop long-term roadmaps now that AI builds faster than they can plan.",
+      "why": "Planning under fast AI building; a clear first-hand account."
+    },
+    {
+      "motion": "This house believes developers should be able to steer coding agents from their phones.",
+      "why": "Convenience versus careful review of agent work."
+    },
+    {
+      "motion": "This house believes that when an AI model gets a fact wrong, engineers should blame the prompt before the model.",
+      "why": "How to diagnose AI factual errors."
+    },
+    {
+      "motion": "This house believes companies should send sensitive AI work only to servers whose operators cannot read it.",
+      "why": "Privacy guarantees versus speed and model choice."
+    },
+    {
+      "motion": "This house believes AI labs should give their strongest models only to selected partners.",
+      "why": "Only press coverage found, no primary source read."
+    }
+  ],
+  "why": "Whether long roadmaps still make sense is a judgment question engineers and managers argue about."
+}
